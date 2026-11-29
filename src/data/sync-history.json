@@ -1,5 +1,32 @@
 [
   {
+    "timestamp": "2026-11-29T06:22:11.050Z",
+    "status": "SUCCESS",
+    "execution_time_ms": 3048,
+    "sources_scanned": [
+      "OpenRouter Public Models Pricing API",
+      "Polymarket Gamma Events API",
+      "Yahoo Finance Institutional Quotes (21 Tech Tickers & Macro Indicators)",
+      "SEC EDGAR Submissions (Oracle CIK 0001341439)",
+      "AI Capital Tracker Verified Primary Ledger (deals.json)"
+    ],
+    "burst_probability": 33.9,
+    "composite_score": 49,
+    "risk_band": "guarded",
+    "merton_dd": 5.13,
+    "altman_z": 8.41,
+    "token_decline_multiple": "670x",
+    "polymarket_yes_prob": 0.161,
+    "disclosed_volume_usd": 2872873160000,
+    "debt_share_pct": "7.5%",
+    "deals_count": 169,
+    "delta_vs_previous": {
+      "burst_probability_delta": -0.4,
+      "polymarket_prob_delta": -0.019,
+      "disclosed_volume_delta_usd": 0
+    }
+  },
+  {
     "timestamp": "2026-11-28T06:56:02.943Z",
     "status": "SUCCESS",
     "execution_time_ms": 3199,
@@ -778,33 +805,6 @@
     "deals_count": 169,
     "delta_vs_previous": {
       "burst_probability_delta": -2.1,
-      "polymarket_prob_delta": 0.001,
-      "disclosed_volume_delta_usd": 0
-    }
-  },
-  {
-    "timestamp": "2026-10-23T03:56:24.238Z",
-    "status": "SUCCESS",
-    "execution_time_ms": 3737,
-    "sources_scanned": [
-      "OpenRouter Public Models Pricing API",
-      "Polymarket Gamma Events API",
-      "Yahoo Finance Institutional Quotes (21 Tech Tickers & Macro Indicators)",
-      "SEC EDGAR Submissions (Oracle CIK 0001341439)",
-      "AI Capital Tracker Verified Primary Ledger (deals.json)"
-    ],
-    "burst_probability": 33.3,
-    "composite_score": 48.8,
-    "risk_band": "guarded",
-    "merton_dd": 5.13,
-    "altman_z": 8.41,
-    "token_decline_multiple": "182x",
-    "polymarket_yes_prob": 0.0945,
-    "disclosed_volume_usd": 2872873160000,
-    "debt_share_pct": "7.5%",
-    "deals_count": 169,
-    "delta_vs_previous": {
-      "burst_probability_delta": -4.6,
       "polymarket_prob_delta": 0.001,
       "disclosed_volume_delta_usd": 0
     }
