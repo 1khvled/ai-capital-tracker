@@ -23,7 +23,7 @@ import type {
  */
 export function evaluateBubbleModel(
   inputs: BubbleModelInputs,
-  options?: { skipSubModels?: boolean }
+  options?: { skipSubModels?: boolean; asOf?: Date }
 ): BubbleModelResult {
   const contributions: FactorContribution[] = [];
   let totalRiskEarned = 0;
@@ -32,9 +32,16 @@ export function evaluateBubbleModel(
   let riskCoverageWeight = 0; // risk-only coverage (0-1), published as `coverage`
   let damperCoverage = 0;
 
+  // Evaluation clock: explicit override > the input snapshot's own timestamp > now.
+  // Time-dependent factors must never read the wall clock directly, or a frozen
+  // canon drifts with the calendar and the print-stability gate fails.
+  const snapshotStamp = inputs.meta?.last_synced_at;
+  const snapshotDate = snapshotStamp ? new Date(snapshotStamp) : null;
+  const asOf = options?.asOf ?? (snapshotDate && !Number.isNaN(snapshotDate.getTime()) ? snapshotDate : new Date());
+
   // 1. Evaluate all factors
   for (const factor of MODEL_FACTORS) {
-    const reading = factor.compute(inputs);
+    const reading = factor.compute(inputs, asOf);
 
     if (factor.kind === 'risk') {
       // Risk factor: 0 (calm) -> 1 (extreme); factors with a convex tail may reach 2.
