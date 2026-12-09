@@ -1,7 +1,7 @@
 {
   "_snapshot": {
     "date": "2026-12-09",
-    "captured_at": "2026-12-09T17:33:20.591Z",
+    "captured_at": "2026-12-09T17:39:20.684Z",
     "rule": "canonical daily snapshot — the last successful run of the UTC day owns this file"
   },
   "inputs": {
@@ -87,9 +87,9 @@
       "count": 169
     },
     "crowd": {
-      "yesProbability": 0.3855,
+      "yesProbability": 0.3795,
       "volumeUsd": 11661320.048180005,
-      "bubble2026Probability": 0.3855,
+      "bubble2026Probability": 0.3795,
       "bubble2027Probability": 0.635,
       "activeContractsCount": 16,
       "markets": [
@@ -114,15 +114,15 @@
           "question": "AI bubble burst in 2026?",
           "slug": "ai-industry-downturn-by-december-31-2026-857",
           "eventSlug": "ai-bubble-burst-by",
-          "yesProbabilityPct": 38.6,
-          "noProbabilityPct": 61.5,
+          "yesProbabilityPct": 38,
+          "noProbabilityPct": 62.1,
           "volumeUsd": 4034182,
           "endDate": "2027-01-01T04:59:00Z",
           "closed": false,
           "active": true,
-          "liquidityUsd": 22608,
-          "spreadPct": 4.3,
-          "oneDayPriceChangePct": 5,
+          "liquidityUsd": 22483,
+          "spreadPct": 6.3,
+          "oneDayPriceChangePct": 4.4,
           "referralUrl": "https://polymarket.com/event/ai-bubble-burst-by?r=AIbubble"
         },
         {
@@ -152,7 +152,7 @@
           "endDate": "2027-07-01T03:59:00Z",
           "closed": false,
           "active": true,
-          "liquidityUsd": 28693,
+          "liquidityUsd": 28703,
           "spreadPct": 3,
           "oneDayPriceChangePct": 5,
           "referralUrl": "https://polymarket.com/event/ai-bubble-burst-by?r=AIbubble"
@@ -248,7 +248,7 @@
           "endDate": "2027-01-01T04:59:00Z",
           "closed": false,
           "active": true,
-          "liquidityUsd": 21652,
+          "liquidityUsd": 21646,
           "spreadPct": 0.2,
           "oneDayPriceChangePct": 0.2,
           "referralUrl": "https://polymarket.com/event/openai-ipo-by?r=AIbubble"
@@ -264,7 +264,7 @@
           "endDate": "2027-04-01T03:59:00Z",
           "closed": false,
           "active": true,
-          "liquidityUsd": 18583,
+          "liquidityUsd": 22538,
           "spreadPct": 2,
           "oneDayPriceChangePct": 0,
           "referralUrl": "https://polymarket.com/event/openai-ipo-by?r=AIbubble"
@@ -280,7 +280,7 @@
           "endDate": "2027-07-01T03:59:00Z",
           "closed": false,
           "active": true,
-          "liquidityUsd": 8756,
+          "liquidityUsd": 9178,
           "spreadPct": 1,
           "oneDayPriceChangePct": 0,
           "referralUrl": "https://polymarket.com/event/openai-ipo-by?r=AIbubble"
@@ -296,7 +296,7 @@
           "endDate": "2027-01-01T04:59:00Z",
           "closed": false,
           "active": true,
-          "liquidityUsd": 10943,
+          "liquidityUsd": 11798,
           "spreadPct": 0.2,
           "oneDayPriceChangePct": -0.1,
           "referralUrl": "https://polymarket.com/event/openai-announces-it-has-achieved-agi-before-2027?r=AIbubble"
@@ -328,7 +328,7 @@
           "endDate": "2027-01-01T04:59:00Z",
           "closed": false,
           "active": true,
-          "liquidityUsd": 7930,
+          "liquidityUsd": 8232,
           "spreadPct": 0.1,
           "oneDayPriceChangePct": 0,
           "referralUrl": "https://polymarket.com/event/anthropic-acquired-before-2027?r=AIbubble"
@@ -443,11 +443,12 @@
         "OpenRouter scan 2026-11-25T07:39:07.964Z: deepseek/deepseek-v4.1-flash BASE row matched (deepseek/deepseek-v4.1-flash) — scanned prompt $0.14/1M, completion $0.42/1M (drift 212.5% vs the verified $0.0448/$0.08 pair, tolerance ±25%) — the scanned base-row price was outside the ±25% band, so 214× was published as scanned. Variant rows present in the catalog and excluded from the anchor: deepseek/deepseek-v4.1-flash-1017, deepseek/deepseek-v4.1-flash-1017:batch, deepseek/deepseek-v4.1-flash:batch",
         "OpenRouter scan 2026-11-26T07:28:51.475Z: deepseek/deepseek-v4.1-flash BASE row matched (deepseek/deepseek-v4.1-flash) — scanned prompt $0.14/1M, completion $0.42/1M (drift 212.5% vs the verified $0.0448/$0.08 pair, tolerance ±25%) — the scanned base-row price was outside the ±25% band, so 214× was published as scanned. Variant rows present in the catalog and excluded from the anchor: deepseek/deepseek-v4.1-flash-1017, deepseek/deepseek-v4.1-flash-1017:batch, deepseek/deepseek-v4.1-flash:batch",
         "OpenRouter scan 2026-11-27T07:26:02.797Z: deepseek/deepseek-v4.1-flash BASE row matched (deepseek/deepseek-v4.1-flash) — scanned prompt $0.14/1M, completion $0.42/1M (drift 212.5% vs the verified $0.0448/$0.08 pair, tolerance ±25%) — the scanned base-row price was outside the ±25% band, so 214× was published as scanned. Variant rows present in the catalog and excluded from the anchor: deepseek/deepseek-v4.1-flash-1017, deepseek/deepseek-v4.1-flash-1017:batch, deepseek/deepseek-v4.1-flash:batch",
-        "OpenRouter scan 2026-12-09T17:33:13.405Z: deepseek/deepseek-v4.1-flash BASE row matched (deepseek/deepseek-v4.1-flash) — scanned prompt $0.0019/1M, completion $0.5/1M (drift 95.76% vs the verified $0.0448/$0.08 pair, tolerance ±25%) — the scanned base-row price was outside the ±25% band, so 7000× was published as scanned. Variant rows present in the catalog and excluded from the anchor: deepseek/deepseek-v4.1-flash-1017, deepseek/deepseek-v4.1-flash-1017:batch, deepseek/deepseek-v4.1-flash-1017:tee, deepseek/deepseek-v4.1-flash:batch"
+        "OpenRouter scan 2026-12-09T17:33:13.405Z: deepseek/deepseek-v4.1-flash BASE row matched (deepseek/deepseek-v4.1-flash) — scanned prompt $0.0019/1M, completion $0.5/1M (drift 95.76% vs the verified $0.0448/$0.08 pair, tolerance ±25%) — the scanned base-row price was outside the ±25% band, so 7000× was published as scanned. Variant rows present in the catalog and excluded from the anchor: deepseek/deepseek-v4.1-flash-1017, deepseek/deepseek-v4.1-flash-1017:batch, deepseek/deepseek-v4.1-flash-1017:tee, deepseek/deepseek-v4.1-flash:batch",
+        "OpenRouter scan 2026-12-09T17:39:16.023Z: deepseek/deepseek-v4.1-flash BASE row matched (deepseek/deepseek-v4.1-flash) — scanned prompt $0.0019/1M, completion $0.5/1M (drift 95.76% vs the verified $0.0448/$0.08 pair, tolerance ±25%) — the scanned base-row price was outside the ±25% band, so 7000× was published as scanned. Variant rows present in the catalog and excluded from the anchor: deepseek/deepseek-v4.1-flash-1017, deepseek/deepseek-v4.1-flash-1017:batch, deepseek/deepseek-v4.1-flash-1017:tee, deepseek/deepseek-v4.1-flash:batch"
       ]
     },
     "meta": {
-      "last_synced_at": "2026-12-09T17:33:20.268Z",
+      "last_synced_at": "2026-12-09T17:39:20.277Z",
       "sync_mode": "autonomous_24h_telemetry",
       "sources": [
         "Federal Reserve Economic Data (FRED) St. Louis API (DGS10, DGS2, BAMLH0A0HYM2, FEDFUNDS)",

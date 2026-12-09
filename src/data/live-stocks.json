@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T17:33:20.268Z",
+  "timestamp": "2026-12-09T17:39:20.277Z",
   "stocks": [
     {
       "ticker": "NVDA",
@@ -15,7 +15,7 @@
     {
       "ticker": "MSFT",
       "name": "Microsoft Corporation",
-      "priceUsd": 457.76,
+      "priceUsd": 457.85,
       "change24hPct": -4,
       "category": "Hyperscaler",
       "athUsd": 559.15,
@@ -26,19 +26,19 @@
     {
       "ticker": "AAPL",
       "name": "Apple Inc.",
-      "priceUsd": 351.67,
+      "priceUsd": 351.49,
       "change24hPct": -0.7,
       "category": "Hyperscaler",
       "athUsd": 360.83,
-      "drawdownFromAthPct": -2.5,
+      "drawdownFromAthPct": -2.6,
       "role": "Edge AI Device Monopoly & $136B+ Free Cash Flow Engine",
       "marketCapDisplay": "$5.18T"
     },
     {
       "ticker": "GOOGL",
       "name": "Alphabet Inc.",
-      "priceUsd": 281.15,
-      "change24hPct": -1.2,
+      "priceUsd": 280.96,
+      "change24hPct": -1.3,
       "category": "Hyperscaler",
       "athUsd": 408.61,
       "drawdownFromAthPct": -31.2,
@@ -48,7 +48,7 @@
     {
       "ticker": "AMZN",
       "name": "Amazon.com Inc.",
-      "priceUsd": 258.79,
+      "priceUsd": 258.81,
       "change24hPct": -0.2,
       "category": "Hyperscaler",
       "athUsd": 287.2,
@@ -60,7 +60,7 @@
     {
       "ticker": "META",
       "name": "Meta Platforms Inc.",
-      "priceUsd": 645.83,
+      "priceUsd": 645.82,
       "change24hPct": -2.2,
       "category": "Hyperscaler",
       "athUsd": 779.82,
@@ -71,8 +71,8 @@
     {
       "ticker": "SPCX",
       "name": "SpaceX",
-      "priceUsd": 136.69,
-      "change24hPct": 1.2,
+      "priceUsd": 136.65,
+      "change24hPct": 1.1,
       "category": "Hyperscaler",
       "athUsd": 225.64,
       "drawdownFromAthPct": -39.4,
@@ -82,11 +82,11 @@
     {
       "ticker": "ORCL",
       "name": "Oracle Corporation",
-      "priceUsd": 99.1,
-      "change24hPct": 2,
+      "priceUsd": 98.87,
+      "change24hPct": 1.7,
       "category": "Hyperscaler",
       "athUsd": 289.24,
-      "drawdownFromAthPct": -65.7,
+      "drawdownFromAthPct": -65.8,
       "role": "5Y CDS Credit Proxy & GPU Cluster Debt Anchor",
       "marketCapDisplay": "$387.8B",
       "sharesOutstanding": 3023736000
@@ -94,7 +94,7 @@
     {
       "ticker": "TSM",
       "name": "Taiwan Semiconductor (TSMC)",
-      "priceUsd": 338.41,
+      "priceUsd": 338.3,
       "change24hPct": 0.2,
       "category": "Semiconductor",
       "athUsd": 487.47,
@@ -105,7 +105,7 @@
     {
       "ticker": "AVGO",
       "name": "Broadcom Inc.",
-      "priceUsd": 312.28,
+      "priceUsd": 312.35,
       "change24hPct": 0.1,
       "category": "Semiconductor",
       "athUsd": 495,
@@ -116,8 +116,8 @@
     {
       "ticker": "CRWV",
       "name": "CoreWeave Inc.",
-      "priceUsd": 46.41,
-      "change24hPct": 3.4,
+      "priceUsd": 46.32,
+      "change24hPct": 3.2,
       "category": "Power & Infrastructure",
       "athUsd": 141.79,
       "drawdownFromAthPct": -67.3,
@@ -128,8 +128,8 @@
     {
       "ticker": "PLTR",
       "name": "Palantir Technologies",
-      "priceUsd": 186.38,
-      "change24hPct": 1.1,
+      "priceUsd": 186.3,
+      "change24hPct": 1,
       "category": "Frontier Lab Partner",
       "athUsd": 212.94,
       "drawdownFromAthPct": -12.5,
@@ -139,7 +139,7 @@
     {
       "ticker": "AMD",
       "name": "Advanced Micro Devices",
-      "priceUsd": 433.09,
+      "priceUsd": 433.27,
       "change24hPct": 3.4,
       "category": "Semiconductor",
       "athUsd": 658.52,
@@ -150,30 +150,30 @@
     {
       "ticker": "INTC",
       "name": "Intel Corporation",
-      "priceUsd": 56.02,
+      "priceUsd": 56.01,
       "change24hPct": 1.2,
       "category": "Semiconductor",
       "athUsd": 142.35,
-      "drawdownFromAthPct": -60.6,
+      "drawdownFromAthPct": -60.7,
       "role": "Gaudi AI Accelerators & Datacenter Foundry",
       "marketCapDisplay": "$386B"
     },
     {
       "ticker": "ASML",
       "name": "ASML Holding",
-      "priceUsd": 1307.24,
+      "priceUsd": 1306.82,
       "change24hPct": -1.7,
       "category": "Semiconductor",
       "athUsd": 1999.96,
-      "drawdownFromAthPct": -34.6,
+      "drawdownFromAthPct": -34.7,
       "role": "EUV Lithography Monopoly for AI Silicon",
       "marketCapDisplay": "$645B"
     },
     {
       "ticker": "QCOM",
       "name": "Qualcomm Inc.",
-      "priceUsd": 157.59,
-      "change24hPct": 0.6,
+      "priceUsd": 157.51,
+      "change24hPct": 0.5,
       "category": "Semiconductor",
       "athUsd": 259.92,
       "drawdownFromAthPct": -39.4,
@@ -183,7 +183,7 @@
     {
       "ticker": "CEG",
       "name": "Constellation Energy",
-      "priceUsd": 239.98,
+      "priceUsd": 239.88,
       "change24hPct": -0.1,
       "category": "Power & Infrastructure",
       "athUsd": 406.04,
@@ -195,30 +195,30 @@
     {
       "ticker": "VST",
       "name": "Vistra Corp.",
-      "priceUsd": 132.13,
-      "change24hPct": 0.8,
+      "priceUsd": 131.95,
+      "change24hPct": 0.7,
       "category": "Power & Infrastructure",
       "athUsd": 205.5,
-      "drawdownFromAthPct": -35.7,
+      "drawdownFromAthPct": -35.8,
       "role": "Nuclear & Datacenter Power IPP Provider",
       "marketCapDisplay": "$52.8B"
     },
     {
       "ticker": "GEV",
       "name": "GE Vernova",
-      "priceUsd": 743.37,
-      "change24hPct": 0.5,
+      "priceUsd": 742.5,
+      "change24hPct": 0.4,
       "category": "Power & Infrastructure",
       "athUsd": 1195.94,
-      "drawdownFromAthPct": -37.8,
+      "drawdownFromAthPct": -37.9,
       "role": "Electrical Grid Transformers & Gas Turbines",
       "marketCapDisplay": "$252B"
     },
     {
       "ticker": "DELL",
       "name": "Dell Technologies",
-      "priceUsd": 349.84,
-      "change24hPct": 2.3,
+      "priceUsd": 349.66,
+      "change24hPct": 2.2,
       "category": "Power & Infrastructure",
       "athUsd": 595.51,
       "drawdownFromAthPct": -41.3,
@@ -228,8 +228,8 @@
     {
       "ticker": "SMCI",
       "name": "Super Micro Computer",
-      "priceUsd": 23.5,
-      "change24hPct": 5.2,
+      "priceUsd": 23.47,
+      "change24hPct": 5.1,
       "category": "Power & Infrastructure",
       "athUsd": 56.6,
       "drawdownFromAthPct": -58.5,
@@ -240,11 +240,11 @@
     {
       "ticker": "NBIS",
       "name": "Nebius Group",
-      "priceUsd": 95.9,
-      "change24hPct": 3.6,
+      "priceUsd": 95.61,
+      "change24hPct": 3.3,
       "category": "Power & Infrastructure",
       "athUsd": 299.86,
-      "drawdownFromAthPct": -68,
+      "drawdownFromAthPct": -68.1,
       "role": "AI Neocloud & $17.4B Microsoft Compute Partner",
       "marketCapDisplay": "$45.0B",
       "sharesOutstanding": 271855218
@@ -252,18 +252,18 @@
     {
       "ticker": "CRWD",
       "name": "CrowdStrike Holdings",
-      "priceUsd": 249.49,
-      "change24hPct": -3,
+      "priceUsd": 248.86,
+      "change24hPct": -3.3,
       "category": "Frontier Lab Partner",
       "athUsd": 286.99,
-      "drawdownFromAthPct": -13.1,
+      "drawdownFromAthPct": -13.3,
       "role": "Enterprise AI Cybersecurity & Charlotte AI",
       "marketCapDisplay": "$55.4B"
     },
     {
       "ticker": "ANET",
       "name": "Arista Networks",
-      "priceUsd": 195.27,
+      "priceUsd": 195.34,
       "change24hPct": 0.9,
       "category": "Power & Infrastructure",
       "athUsd": 217.41,
@@ -274,11 +274,11 @@
     {
       "ticker": "SNPS",
       "name": "Synopsys Inc.",
-      "priceUsd": 451.9,
-      "change24hPct": 7.6,
+      "priceUsd": 449.88,
+      "change24hPct": 7.2,
       "category": "Semiconductor",
       "athUsd": 539.48,
-      "drawdownFromAthPct": -16.2,
+      "drawdownFromAthPct": -16.6,
       "role": "EDA Silicon Design IP & AI Chip Verification",
       "marketCapDisplay": "$69.8B"
     }
@@ -347,9 +347,9 @@
     {
       "symbol": "VIX",
       "name": "CBOE Volatility Index",
-      "valueDisplay": "21.68",
-      "changeDisplay": "-0.7%",
-      "changePct": -0.7,
+      "valueDisplay": "21.52",
+      "changeDisplay": "-1.4%",
+      "changePct": -1.4,
       "isRiskPositive": true,
       "category": "Credit & Debt",
       "description": "Equity market implied volatility and systemic tail-risk sentiment"
