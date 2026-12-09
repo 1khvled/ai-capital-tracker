@@ -37,7 +37,7 @@ export interface ModelFactor {
   explain: string;
   /** Formula in plain text, for the published recipe. */
   formula: string;
-  compute: (inputs: BubbleModelInputs) => FactorReading;
+  compute: (inputs: BubbleModelInputs, asOf: Date) => FactorReading;
 }
 
 const clamp01 = (x: number): number => Math.min(1, Math.max(0, x));
@@ -498,16 +498,18 @@ const velocity: ModelFactor = {
     'Is disclosed money still accelerating, is there an unclosed backlog, and has the megadeal flow gone quiet? Tops end with a bang or a hush.',
   formula:
     'score = 0.45·ramp(annualizedRunRate, $400B, $1.2T) + 0.35·ramp(announcedShare, 5%, 25%) + 0.20·ramp(daysSinceLastMega, 10, 90)',
-  compute: (i) => {
+  compute: (i, asOf) => {
     if (!i.ledger) return { score: 0.35, reading: 'Ledger aggregates unavailable', coverage: 0 };
-    const now = new Date();
-    const y = now.getUTCFullYear();
+    // The evaluation clock is the input snapshot's `last_synced_at` (resolved by the
+    // engine, overridable via options.asOf) — never the wall clock, so a frozen input
+    // set is reproducible forever instead of drifting as the calendar advances.
+    const y = asOf.getUTCFullYear();
     // 2026-10-19 (pass 11): the fallback is the CURRENT-YEAR disclosed total (ledger.byYear[2026]),
     // NOT the all-time ledger total — 769,180,302,026 was a stale 2026 YTD figure. Verified:
     // live-inputs.json ledger.byYear["2026"] = 812,536,300,000 (which is what produces the published
     // "$975B/yr" annualized pace: 812,536,300,000 ÷ 10 months × 12).
     const yCurr = i.ledger.byYear[y] ?? 812_536_300_000;
-    const elapsed = Math.max(1, Math.min(12, now.getUTCMonth() + 1));
+    const elapsed = Math.max(1, Math.min(12, asOf.getUTCMonth() + 1));
     const annualized = (yCurr / elapsed) * 12;
     const speed = ramp(annualized, 400_000_000_000, 1_200_000_000_000);
     const backlog = ramp(i.ledger.announcedShare, 0.05, 0.25);

@@ -139,6 +139,13 @@ export const MC_SHOCK_PARAMS = {
  * 1. Unified Multi-Factor Bubble Stress Evaluation
  */
 export function evaluateBubbleModel(inputs, options = {}) {
+  // Evaluation clock: explicit override > the input snapshot's own timestamp > now.
+  // Mirrors src/lib/model/engine.ts — time-dependent factors must never read the wall
+  // clock directly, or a frozen canon drifts with the calendar.
+  const snapshotStamp = inputs?.meta?.last_synced_at;
+  const snapshotDate = snapshotStamp ? new Date(snapshotStamp) : null;
+  const asOf = options.asOf ? new Date(options.asOf) : (snapshotDate && !Number.isNaN(snapshotDate.getTime()) ? snapshotDate : new Date());
+
   const contributions = [];
   let totalRiskEarned = 0;
   let totalRiskCoverageWeight = 0;
@@ -321,10 +328,9 @@ export function evaluateBubbleModel(inputs, options = {}) {
 
   // Factor 6: Funding Velocity & Pipeline (weight: 10)
   {
-    const now = new Date();
-    const y = now.getUTCFullYear();
+    const y = asOf.getUTCFullYear();
     const yCurr = inputs.ledger?.byYear?.[y] ?? 812_536_300_000;
-    const elapsed = Math.max(1, Math.min(12, now.getUTCMonth() + 1));
+    const elapsed = Math.max(1, Math.min(12, asOf.getUTCMonth() + 1));
     const annualized = (yCurr / elapsed) * 12;
     const speed = ramp(annualized, 400_000_000_000, 1_200_000_000_000);
     const backlog = ramp(inputs.ledger?.announcedShare ?? 0.101, 0.05, 0.25);

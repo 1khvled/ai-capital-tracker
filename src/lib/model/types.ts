@@ -149,6 +149,8 @@ export interface BubbleModelInputs {
   capex: CapexInput | null;
   macro?: MacroInputs | null;
   aiDebt?: AiDebtMetricsInput | null;
+  /** Snapshot provenance; `last_synced_at` is the model's evaluation clock. */
+  meta?: { last_synced_at?: string; [key: string]: unknown } | null;
 }
 
 export type FactorKind = 'risk' | 'damper';
