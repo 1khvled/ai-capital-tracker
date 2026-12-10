@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-09T17:39:20.670Z",
+  "timestamp": "2026-12-10T13:41:35.820Z",
   "model_version": "2.7.0",
-  "burstProbability": 38.5,
+  "burstProbability": 38.4,
   "compositeScore": 50.8,
   "band": "guarded",
   "coverage": 1,
-  "fragilityIndex": 53,
+  "fragilityIndex": 52,
   "systemicContagionPoints": 2.7,
   "topDriverIds": [
     "debt_reliance",
@@ -55,10 +55,10 @@
       "label": "Macro interest rates & inflation (US10Y)",
       "kind": "risk",
       "weightPct": 12,
-      "earnedPoints": 8.4,
+      "earnedPoints": 8.3,
       "reading": {
-        "score": 0.6973333333333332,
-        "reading": "US10Y 4.97% (neutral 3.75%); CPI 3.7% YoY; HY-OAS 360bp; Fed Funds 3.75%",
+        "score": 0.6900000000000001,
+        "reading": "US10Y 4.95% (neutral 3.75%); CPI 3.7% YoY; HY-OAS 360bp; Fed Funds 3.75%",
         "coverage": 1
       }
     },
@@ -81,8 +81,8 @@
       "weightPct": 10,
       "earnedPoints": 4.8,
       "reading": {
-        "score": 0.47630166875,
-        "reading": "Annualized pace: $813B/yr; 10.1% backlog; 72d since last mega deal",
+        "score": 0.47880166874999996,
+        "reading": "Annualized pace: $813B/yr; 10.1% backlog; 73d since last mega deal",
         "coverage": 1
       }
     },
@@ -91,10 +91,10 @@
       "label": "Crowd odds (prediction markets)",
       "kind": "risk",
       "weightPct": 9,
-      "earnedPoints": 3.4,
+      "earnedPoints": 2.6,
       "reading": {
-        "score": 0.3795,
-        "reading": "Polymarket crowd: 38.0% YES ($11.66M volume)",
+        "score": 0.284,
+        "reading": "Polymarket crowd: 28.4% YES ($11.72M volume)",
         "coverage": 1
       }
     },
@@ -115,10 +115,10 @@
       "label": "Real-use damper",
       "kind": "damper",
       "weightPct": 10,
-      "earnedPoints": -5.2,
+      "earnedPoints": -4.3,
       "reading": {
-        "score": 0.5222222222222223,
-        "reading": "Users +50% YoY, inference 7000× cheaper, training cost rising",
+        "score": 0.43191322352302786,
+        "reading": "Users +50% YoY, inference 250× cheaper, training cost rising",
         "coverage": 1
       }
     }
@@ -165,21 +165,21 @@
     "aiCapeMultiple": 32.4,
     "historicalMedianCape": 17.2,
     "earningsYieldPct": 3.09,
-    "real10yYieldPct": 2.62,
-    "excessCapeYieldPct": 0.47,
+    "real10yYieldPct": 2.6,
+    "excessCapeYieldPct": 0.49,
     "equityRiskPremiumBand": "Compressed (<1.5%)",
     "equityRiskPremiumStatus": "Compressed (<1.5%)",
-    "interpretation": "Excess CAPE Yield of +0.47% is in the Compressed band (<1.5%), indicating that AI and mega-cap tech equities offer a wafer-thin risk premium over real Treasuries (2.62%). Tech valuation multiples (CAPE 32.4x vs historical median 17.2x) leave negligible safety margin against interest rate or earnings growth disappointments."
+    "interpretation": "Excess CAPE Yield of +0.49% is in the Compressed band (<1.5%), indicating that AI and mega-cap tech equities offer a wafer-thin risk premium over real Treasuries (2.60%). Tech valuation multiples (CAPE 32.4x vs historical median 17.2x) leave negligible safety margin against interest rate or earnings growth disappointments."
   },
   "monteCarlo": {
     "iterationsCount": 25000,
     "meanProbabilityPct": 38.6,
-    "medianProbabilityPct": 32.3,
+    "medianProbabilityPct": 32.2,
     "stdDevPct": 20.2,
-    "variance": 408.5,
+    "variance": 408.8,
     "ci90Pct": [
       17.9,
-      69.2
+      69.1
     ],
     "ci95Pct": [
       14.8,
@@ -197,47 +197,47 @@
     "valueAtRisk99Pct": 94.4,
     "conditionalValueAtRisk99Pct": 96,
     "skewness": 0.92,
-    "kurtosis": 3.1,
+    "kurtosis": 3.11,
     "histogram": [
       {
         "range": "0%–10%",
-        "count": 282,
+        "count": 279,
         "percentage": 1.1
       },
       {
         "range": "10%–20%",
-        "count": 3405,
-        "percentage": 13.6
+        "count": 3428,
+        "percentage": 13.7
       },
       {
         "range": "20%–30%",
-        "count": 7477,
-        "percentage": 29.9
+        "count": 7453,
+        "percentage": 29.8
       },
       {
         "range": "30%–40%",
-        "count": 4352,
-        "percentage": 17.4
+        "count": 4368,
+        "percentage": 17.5
       },
       {
         "range": "40%–50%",
-        "count": 2909,
+        "count": 2904,
         "percentage": 11.6
       },
       {
         "range": "50%–60%",
-        "count": 2443,
+        "count": 2444,
         "percentage": 9.8
       },
       {
         "range": "60%–70%",
-        "count": 1743,
-        "percentage": 7
+        "count": 1732,
+        "percentage": 6.9
       },
       {
         "range": "70%–80%",
-        "count": 1110,
-        "percentage": 4.4
+        "count": 1115,
+        "percentage": 4.5
       },
       {
         "range": "80%–90%",
@@ -246,11 +246,11 @@
       },
       {
         "range": "90%–100%",
-        "count": 541,
+        "count": 539,
         "percentage": 2.2
       }
     ],
-    "executionTimeMs": 332
+    "executionTimeMs": 348
   },
   "_corrections": [
     "2026-10-19 (fix lane A, pass 11): re-evaluated against the corrected src/data/live-inputs.json — macro.highYieldSpreadBps 329 → 323bp (FRED BAMLH0A0HYM2, Oct 15 2026; the published level was the HYG-inverse proxy) and adoption.apiPriceDeclineMultiple 798 → 670× (input basis: GPT-4 $30/1M Mar 2023 → DeepSeek V4.1 Flash $0.0448/1M, OpenRouter Oct 19 2026). The HY-OAS correction moves the macro_rates factor 0.7202 → 0.7154, the composite 63.4 → 63.3 and the burst probability 71.7% → 71.6% (band unchanged: HIGH).",

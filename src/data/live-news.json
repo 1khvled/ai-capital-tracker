@@ -1,57 +1,13 @@
 [
   {
-    "id": "eeeee4f2-5971-3035-9052-0af4373cf217",
-    "title": "AITX’s RAD Launches ROSA Video Challenge to Bring Security to Life",
-    "publisher": "GlobeNewswire",
-    "link": "https://finance.yahoo.com/technology/ai/articles/aitx-rad-launches-rosa-video-134000399.html",
-    "publishedAt": "2026-12-07T13:40:00.000Z",
-    "timeAgo": "52h ago",
-    "category": "General AI",
-    "impact": "High Impact",
-    "summary": "Live market intelligence reported by GlobeNewswire."
-  },
-  {
-    "id": "17e5980b-66d5-3d37-ad90-0a5c70def575",
-    "title": "AITX Terminates $10 Million Trillium Equity Financing Agreement and Disputes Convertible Note Default Claim",
-    "publisher": "InvestorsHub",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/aitx-terminates-10-million-trillium-153928301.html",
-    "publishedAt": "2026-12-03T15:39:28.000Z",
-    "timeAgo": "146h ago",
-    "category": "General AI",
-    "impact": "High Impact",
-    "summary": "Live market intelligence reported by InvestorsHub."
-  },
-  {
-    "id": "45bd767d-4e85-3b4e-87cc-406a3c96b593",
-    "title": "AITX Terminates Trillium Equity Line Agreement",
-    "publisher": "GlobeNewswire",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/aitx-terminates-trillium-equity-line-134000731.html",
-    "publishedAt": "2026-12-03T13:40:00.000Z",
-    "timeAgo": "148h ago",
-    "category": "General AI",
-    "impact": "High Impact",
-    "summary": "Live market intelligence reported by GlobeNewswire."
-  },
-  {
-    "id": "90f8ea31-c84a-319b-8281-a221dda58774",
-    "title": "AITX’s RAD Takes Aim at the Cost and Complexity of Oil Field Security With RAIA",
-    "publisher": "GlobeNewswire",
-    "link": "https://finance.yahoo.com/energy/articles/aitx-rad-takes-aim-cost-134000404.html",
-    "publishedAt": "2026-12-02T13:40:00.000Z",
-    "timeAgo": "172h ago",
-    "category": "General AI",
-    "impact": "Market Sentiment",
-    "summary": "Live market intelligence reported by GlobeNewswire."
-  },
-  {
     "id": "d600c805-58cf-3779-ba4e-a36f625ba36a",
     "title": "GLOBAL X COMPLETES CHANGES FOR FIVE ETFs",
     "publisher": "CNW Group",
     "link": "https://finance.yahoo.com/markets/options/articles/global-x-completes-changes-five-130000706.html",
     "publishedAt": "2026-12-01T13:00:00.000Z",
-    "timeAgo": "197h ago",
+    "timeAgo": "217h ago",
     "category": "General AI",
-    "impact": "Market Sentiment",
+    "impact": "High Impact",
     "summary": "Live market intelligence reported by CNW Group."
   },
   {
@@ -60,9 +16,9 @@
     "publisher": "MarketBeat",
     "link": "https://finance.yahoo.com/markets/stocks/articles/5-ai-stocks-turning-growth-123500833.html",
     "publishedAt": "2026-12-01T12:35:00.000Z",
-    "timeAgo": "197h ago",
+    "timeAgo": "217h ago",
     "category": "General AI",
-    "impact": "Market Sentiment",
+    "impact": "High Impact",
     "summary": "Live market intelligence reported by MarketBeat."
   },
   {
@@ -71,9 +27,9 @@
     "publisher": "Zacks",
     "link": "https://finance.yahoo.com/technology/ai/articles/zacks-analyst-blog-highlights-themes-075000158.html",
     "publishedAt": "2026-12-01T07:50:00.000Z",
-    "timeAgo": "202h ago",
+    "timeAgo": "222h ago",
     "category": "Silicon & Power",
-    "impact": "Market Sentiment",
+    "impact": "High Impact",
     "summary": "Live market intelligence reported by Zacks."
   },
   {
@@ -82,7 +38,7 @@
     "publisher": "Zacks",
     "link": "https://finance.yahoo.com/markets/stocks/articles/stay-ai-trade-signs-weakness-133800970.html",
     "publishedAt": "2026-11-30T13:38:00.000Z",
-    "timeAgo": "220h ago",
+    "timeAgo": "240h ago",
     "category": "General AI",
     "impact": "Market Sentiment",
     "summary": "Live market intelligence reported by Zacks."
@@ -93,7 +49,7 @@
     "publisher": "Zacks",
     "link": "https://finance.yahoo.com/technology/ai/articles/tap-jensen-led-ai-rally-114200565.html",
     "publishedAt": "2026-11-24T11:42:00.000Z",
-    "timeAgo": "366h ago",
+    "timeAgo": "386h ago",
     "category": "General AI",
     "impact": "Market Sentiment",
     "summary": "Live market intelligence reported by Zacks."
@@ -104,9 +60,53 @@
     "publisher": "Zacks",
     "link": "https://finance.yahoo.com/technology/ai/articles/beyond-ai-best-thematic-etf-212200645.html",
     "publishedAt": "2026-11-23T21:22:00.000Z",
-    "timeAgo": "380h ago",
+    "timeAgo": "400h ago",
     "category": "General AI",
     "impact": "Market Sentiment",
     "summary": "Live market intelligence reported by Zacks."
+  },
+  {
+    "id": "90df79a0-9c52-3c9f-8712-7cfb7a9f1463",
+    "title": "Anthropic IPO Puts AI ETF Exposure in Focus as Valuation Bets Cool",
+    "publisher": "Benzinga Prediction Markets",
+    "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-ipo-puts-ai-etf-125753403.html",
+    "publishedAt": "2026-11-19T12:57:53.000Z",
+    "timeAgo": "505h ago",
+    "category": "Frontier Labs",
+    "impact": "Market Sentiment",
+    "summary": "Live market intelligence reported by Benzinga Prediction Markets."
+  },
+  {
+    "id": "946604b9-1348-3c6d-af10-91350ce54373",
+    "title": "Beyond Nvidia: Are Your AI ETFs Resilient Enough to Survive the Fallout?",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/beyond-nvidia-ai-etfs-resilient-134800011.html",
+    "publishedAt": "2026-11-18T13:48:00.000Z",
+    "timeAgo": "528h ago",
+    "category": "Silicon & Power",
+    "impact": "Market Sentiment",
+    "summary": "Live market intelligence reported by Zacks."
+  },
+  {
+    "id": "6700bb43-12ea-3b7d-a62b-9b445f5d9021",
+    "title": "History Says Every S&P 500 Bear Market Has Ended the Same Way. Here's the Pattern.",
+    "publisher": "Motley Fool",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/history-says-every-p-500-112500345.html",
+    "publishedAt": "2026-11-15T11:25:00.000Z",
+    "timeAgo": "602h ago",
+    "category": "General AI",
+    "impact": "Market Sentiment",
+    "summary": "Live market intelligence reported by Motley Fool."
+  },
+  {
+    "id": "afd066c6-5241-33a8-a122-67e566ec91f5",
+    "title": "Here's What Must Happen for SpaceX Stock to Rebound",
+    "publisher": "Motley Fool",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/heres-must-happen-spacex-stock-134200549.html",
+    "publishedAt": "2026-11-09T13:42:00.000Z",
+    "timeAgo": "744h ago",
+    "category": "General AI",
+    "impact": "Market Sentiment",
+    "summary": "Live market intelligence reported by Motley Fool."
   }
 ]
