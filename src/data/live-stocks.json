@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-13T12:22:16.418Z",
+  "timestamp": "2026-12-14T13:07:10.754Z",
   "stocks": [
     {
       "ticker": "NVDA",
@@ -299,7 +299,7 @@
       "name": "2-Year Treasury Yield",
       "valueDisplay": "4.82%",
       "changeDisplay": "+0.0 bps",
-      "changePct": -0.6,
+      "changePct": 0,
       "isRiskPositive": true,
       "category": "Treasury & Rates",
       "description": "Short-end rate pricing near-term Federal Reserve policy stance"
@@ -347,9 +347,9 @@
     {
       "symbol": "VIX",
       "name": "CBOE Volatility Index",
-      "valueDisplay": "23.25",
-      "changeDisplay": "-11.4%",
-      "changePct": -11.4,
+      "valueDisplay": "23.59",
+      "changeDisplay": "+1.5%",
+      "changePct": 1.5,
       "isRiskPositive": true,
       "category": "Credit & Debt",
       "description": "Equity market implied volatility and systemic tail-risk sentiment"
