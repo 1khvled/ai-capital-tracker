@@ -1,5 +1,32 @@
 [
   {
+    "timestamp": "2026-12-16T11:22:28.904Z",
+    "status": "SUCCESS",
+    "execution_time_ms": 4239,
+    "sources_scanned": [
+      "OpenRouter Public Models Pricing API",
+      "Polymarket Gamma Events API",
+      "Yahoo Finance Institutional Quotes (21 Tech Tickers & Macro Indicators)",
+      "SEC EDGAR Submissions (Oracle CIK 0001341439)",
+      "AI Capital Tracker Verified Primary Ledger (deals.json)"
+    ],
+    "burst_probability": 53.1,
+    "composite_score": 56.1,
+    "risk_band": "elevated",
+    "merton_dd": 5.12,
+    "altman_z": 8.41,
+    "token_decline_multiple": "670x",
+    "polymarket_yes_prob": 1,
+    "disclosed_volume_usd": 2872873160000,
+    "debt_share_pct": "7.5%",
+    "deals_count": 169,
+    "delta_vs_previous": {
+      "burst_probability_delta": 2.8,
+      "polymarket_prob_delta": 0.103,
+      "disclosed_volume_delta_usd": 0
+    }
+  },
+  {
     "timestamp": "2026-12-15T18:56:38.328Z",
     "status": "SUCCESS",
     "execution_time_ms": 3051,
@@ -779,33 +806,6 @@
     "delta_vs_previous": {
       "burst_probability_delta": -0.1,
       "polymarket_prob_delta": -0.001,
-      "disclosed_volume_delta_usd": 0
-    }
-  },
-  {
-    "timestamp": "2026-11-09T19:21:38.887Z",
-    "status": "SUCCESS",
-    "execution_time_ms": 6206,
-    "sources_scanned": [
-      "OpenRouter Public Models Pricing API",
-      "Polymarket Gamma Events API",
-      "Yahoo Finance Institutional Quotes (21 Tech Tickers & Macro Indicators)",
-      "SEC EDGAR Submissions (Oracle CIK 0001341439)",
-      "AI Capital Tracker Verified Primary Ledger (deals.json)"
-    ],
-    "burst_probability": 29.1,
-    "composite_score": 47,
-    "risk_band": "guarded",
-    "merton_dd": 5.12,
-    "altman_z": 8.41,
-    "token_decline_multiple": "670x",
-    "polymarket_yes_prob": 0.0725,
-    "disclosed_volume_usd": 2872873160000,
-    "debt_share_pct": "7.5%",
-    "deals_count": 169,
-    "delta_vs_previous": {
-      "burst_probability_delta": 0,
-      "polymarket_prob_delta": 0,
       "disclosed_volume_delta_usd": 0
     }
   }
