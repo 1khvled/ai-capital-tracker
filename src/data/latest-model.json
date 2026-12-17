@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-16T11:22:28.893Z",
+  "timestamp": "2026-12-17T05:06:37.772Z",
   "model_version": "2.7.0",
-  "burstProbability": 53.1,
-  "compositeScore": 56.1,
+  "burstProbability": 54.2,
+  "compositeScore": 56.5,
   "band": "elevated",
   "coverage": 1,
-  "fragilityIndex": 52,
-  "systemicContagionPoints": 2.6,
+  "fragilityIndex": 53,
+  "systemicContagionPoints": 2.7,
   "topDriverIds": [
     "crowd_signal",
     "debt_reliance",
@@ -55,10 +55,10 @@
       "label": "Macro interest rates & inflation (US10Y)",
       "kind": "risk",
       "weightPct": 12,
-      "earnedPoints": 8,
+      "earnedPoints": 8.3,
       "reading": {
-        "score": 0.6696666666666666,
-        "reading": "US10Y 4.84% (neutral 3.75%); CPI 3.7% YoY; HY-OAS 385bp; Fed Funds 3.75%",
+        "score": 0.6928,
+        "reading": "US10Y 4.89% (neutral 3.75%); CPI 3.7% YoY; HY-OAS 391bp; Fed Funds 3.75%",
         "coverage": 1
       }
     },
@@ -79,10 +79,10 @@
       "label": "Funding velocity & pipeline",
       "kind": "risk",
       "weightPct": 10,
-      "earnedPoints": 4.9,
+      "earnedPoints": 5,
       "reading": {
-        "score": 0.49380166875,
-        "reading": "Annualized pace: $813B/yr; 10.1% backlog; 79d since last mega deal",
+        "score": 0.49630166875000004,
+        "reading": "Annualized pace: $813B/yr; 10.1% backlog; 80d since last mega deal",
         "coverage": 1
       }
     },
@@ -94,7 +94,7 @@
       "earnedPoints": 9,
       "reading": {
         "score": 1,
-        "reading": "Polymarket crowd: 100.0% YES ($12.91M volume)",
+        "reading": "Polymarket crowd: 100.0% YES ($12.93M volume)",
         "coverage": 1
       }
     },
@@ -145,19 +145,19 @@
     "interpretation": "Superexponential capital commitment growth with accelerating log-periodic Capex-to-FCF oscillations, placing critical singularity window in early 2027."
   },
   "minsky": {
-    "hedgeSharePct": 55.7,
-    "speculativeSharePct": 31.4,
+    "hedgeSharePct": 55.6,
+    "speculativeSharePct": 31.5,
     "ponziSharePct": 12.9,
-    "minskyFragilityIndex": 65.1,
+    "minskyFragilityIndex": 65.2,
     "currentRegime": "Speculative Transition",
     "refinancingFreezeProbabilityPct": 19.6,
     "breakdown": {
-      "hedgeDebtUsd": 119693952800,
-      "speculativeDebtUsd": 67475585600,
+      "hedgeDebtUsd": 119479062400,
+      "speculativeDebtUsd": 67690476000,
       "ponziDebtUsd": 27720861600
     },
-    "interpretation": "Speculative Transition: 31.4% of debt requires continuous market rollover, and 12.9% relies on equity subsidies. While hyperscalers remain Hedge units (55.7%), peripheral cloud providers and foundation labs face a 19.6% probability of refinancing freeze.",
-    "fragilityIndex": 65.1,
+    "interpretation": "Speculative Transition: 31.5% of debt requires continuous market rollover, and 12.9% relies on equity subsidies. While hyperscalers remain Hedge units (55.6%), peripheral cloud providers and foundation labs face a 19.6% probability of refinancing freeze.",
+    "fragilityIndex": 65.2,
     "regime": "Speculative Transition",
     "ponziDebtSharePct": 12.9
   },
@@ -165,92 +165,92 @@
     "aiCapeMultiple": 32.4,
     "historicalMedianCape": 17.2,
     "earningsYieldPct": 3.09,
-    "real10yYieldPct": 2.49,
-    "excessCapeYieldPct": 0.6,
+    "real10yYieldPct": 2.54,
+    "excessCapeYieldPct": 0.55,
     "equityRiskPremiumBand": "Compressed (<1.5%)",
     "equityRiskPremiumStatus": "Compressed (<1.5%)",
-    "interpretation": "Excess CAPE Yield of +0.60% is in the Compressed band (<1.5%), indicating that AI and mega-cap tech equities offer a wafer-thin risk premium over real Treasuries (2.49%). Tech valuation multiples (CAPE 32.4x vs historical median 17.2x) leave negligible safety margin against interest rate or earnings growth disappointments."
+    "interpretation": "Excess CAPE Yield of +0.55% is in the Compressed band (<1.5%), indicating that AI and mega-cap tech equities offer a wafer-thin risk premium over real Treasuries (2.54%). Tech valuation multiples (CAPE 32.4x vs historical median 17.2x) leave negligible safety margin against interest rate or earnings growth disappointments."
   },
   "monteCarlo": {
     "iterationsCount": 25000,
-    "meanProbabilityPct": 51,
-    "medianProbabilityPct": 46.5,
+    "meanProbabilityPct": 51.6,
+    "medianProbabilityPct": 47.2,
     "stdDevPct": 19.8,
-    "variance": 392.9,
+    "variance": 390.4,
     "ci90Pct": [
-      28.4,
-      80.4
+      29,
+      80.8
     ],
     "ci95Pct": [
-      23.9,
-      88.2
+      24.4,
+      88.4
     ],
     "ciType": "input-sensitivity range (not a probability interval)",
-    "bandLowPct": 23.9,
+    "bandLowPct": 24.4,
     "simulatedShockCorrelations": {
       "cdsHy": 0.798
     },
     "innovationKurtosis": 8.48,
     "innovationExcessKurtosis": 5.48,
-    "valueAtRisk95Pct": 88.2,
-    "conditionalValueAtRisk95Pct": 93.4,
-    "valueAtRisk99Pct": 96.8,
+    "valueAtRisk95Pct": 88.4,
+    "conditionalValueAtRisk95Pct": 93.6,
+    "valueAtRisk99Pct": 96.9,
     "conditionalValueAtRisk99Pct": 97.8,
-    "skewness": 0.49,
-    "kurtosis": 2.37,
+    "skewness": 0.46,
+    "kurtosis": 2.35,
     "histogram": [
       {
         "range": "0%–10%",
-        "count": 22,
+        "count": 20,
         "percentage": 0.1
       },
       {
         "range": "10%–20%",
-        "count": 576,
-        "percentage": 2.3
+        "count": 527,
+        "percentage": 2.1
       },
       {
         "range": "20%–30%",
-        "count": 2520,
-        "percentage": 10.1
+        "count": 2323,
+        "percentage": 9.3
       },
       {
         "range": "30%–40%",
-        "count": 5774,
-        "percentage": 23.1
+        "count": 5638,
+        "percentage": 22.6
       },
       {
         "range": "40%–50%",
-        "count": 5044,
-        "percentage": 20.2
+        "count": 5153,
+        "percentage": 20.6
       },
       {
         "range": "50%–60%",
-        "count": 3091,
-        "percentage": 12.4
+        "count": 3140,
+        "percentage": 12.6
       },
       {
         "range": "60%–70%",
-        "count": 2956,
-        "percentage": 11.8
+        "count": 3010,
+        "percentage": 12
       },
       {
         "range": "70%–80%",
-        "count": 2428,
-        "percentage": 9.7
+        "count": 2511,
+        "percentage": 10
       },
       {
         "range": "80%–90%",
-        "count": 1558,
-        "percentage": 6.2
+        "count": 1623,
+        "percentage": 6.5
       },
       {
         "range": "90%–100%",
-        "count": 1031,
-        "percentage": 4.1
+        "count": 1055,
+        "percentage": 4.2
       }
     ],
-    "executionTimeMs": 318
+    "executionTimeMs": 282
   },
   "_corrections": [
     "2026-10-19 (fix lane A, pass 11): re-evaluated against the corrected src/data/live-inputs.json — macro.highYieldSpreadBps 329 → 323bp (FRED BAMLH0A0HYM2, Oct 15 2026; the published level was the HYG-inverse proxy) and adoption.apiPriceDeclineMultiple 798 → 670× (input basis: GPT-4 $30/1M Mar 2023 → DeepSeek V4.1 Flash $0.0448/1M, OpenRouter Oct 19 2026). The HY-OAS correction moves the macro_rates factor 0.7202 → 0.7154, the composite 63.4 → 63.3 and the burst probability 71.7% → 71.6% (band unchanged: HIGH).",
