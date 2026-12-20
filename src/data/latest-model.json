@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-19T04:27:38.674Z",
+  "timestamp": "2026-12-20T04:10:45.741Z",
   "model_version": "2.7.0",
   "burstProbability": 54.9,
   "compositeScore": 56.8,
@@ -81,8 +81,8 @@
       "weightPct": 10,
       "earnedPoints": 5,
       "reading": {
-        "score": 0.50130166875,
-        "reading": "Annualized pace: $813B/yr; 10.1% backlog; 82d since last mega deal",
+        "score": 0.50380166875,
+        "reading": "Annualized pace: $813B/yr; 10.1% backlog; 83d since last mega deal",
         "coverage": 1
       }
     },
@@ -94,7 +94,7 @@
       "earnedPoints": 9,
       "reading": {
         "score": 1,
-        "reading": "Polymarket crowd: 100.0% YES ($12.95M volume)",
+        "reading": "Polymarket crowd: 100.0% YES ($12.96M volume)",
         "coverage": 1
       }
     },
@@ -173,20 +173,20 @@
   },
   "monteCarlo": {
     "iterationsCount": 25000,
-    "meanProbabilityPct": 52.2,
-    "medianProbabilityPct": 47.9,
+    "meanProbabilityPct": 52.3,
+    "medianProbabilityPct": 48,
     "stdDevPct": 19.6,
-    "variance": 385.9,
+    "variance": 385.6,
     "ci90Pct": [
       29.7,
       81.2
     ],
     "ci95Pct": [
-      25,
+      25.1,
       88.7
     ],
     "ciType": "input-sensitivity range (not a probability interval)",
-    "bandLowPct": 25,
+    "bandLowPct": 25.1,
     "simulatedShockCorrelations": {
       "cdsHy": 0.8
     },
@@ -206,51 +206,51 @@
       },
       {
         "range": "10%–20%",
-        "count": 487,
+        "count": 484,
         "percentage": 1.9
       },
       {
         "range": "20%–30%",
-        "count": 2114,
-        "percentage": 8.5
+        "count": 2096,
+        "percentage": 8.4
       },
       {
         "range": "30%–40%",
-        "count": 5423,
-        "percentage": 21.7
+        "count": 5407,
+        "percentage": 21.6
       },
       {
         "range": "40%–50%",
-        "count": 5327,
-        "percentage": 21.3
+        "count": 5339,
+        "percentage": 21.4
       },
       {
         "range": "50%–60%",
-        "count": 3240,
+        "count": 3245,
         "percentage": 13
       },
       {
         "range": "60%–70%",
-        "count": 3046,
+        "count": 3051,
         "percentage": 12.2
       },
       {
         "range": "70%–80%",
-        "count": 2568,
+        "count": 2574,
         "percentage": 10.3
       },
       {
         "range": "80%–90%",
-        "count": 1692,
+        "count": 1698,
         "percentage": 6.8
       },
       {
         "range": "90%–100%",
-        "count": 1088,
+        "count": 1091,
         "percentage": 4.4
       }
     ],
-    "executionTimeMs": 262
+    "executionTimeMs": 245
   },
   "_corrections": [
     "2026-10-19 (fix lane A, pass 11): re-evaluated against the corrected src/data/live-inputs.json — macro.highYieldSpreadBps 329 → 323bp (FRED BAMLH0A0HYM2, Oct 15 2026; the published level was the HYG-inverse proxy) and adoption.apiPriceDeclineMultiple 798 → 670× (input basis: GPT-4 $30/1M Mar 2023 → DeepSeek V4.1 Flash $0.0448/1M, OpenRouter Oct 19 2026). The HY-OAS correction moves the macro_rates factor 0.7202 → 0.7154, the composite 63.4 → 63.3 and the burst probability 71.7% → 71.6% (band unchanged: HIGH).",
