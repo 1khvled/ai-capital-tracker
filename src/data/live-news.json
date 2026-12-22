@@ -1,11 +1,22 @@
 [
   {
+    "id": "b7e569e4-a51b-36d4-81a5-22057ba18a41",
+    "title": "The Zacks Analyst Blog Highlights BOTZ, ROBO, KOID, ROBT, BOTT and XLK",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-botz-085600953.html",
+    "publishedAt": "2026-12-21T08:56:00.000Z",
+    "timeAgo": "21h ago",
+    "category": "General AI",
+    "impact": "High Impact",
+    "summary": "Live market intelligence reported by Zacks."
+  },
+  {
     "id": "8acf52f6-125e-381a-9d0f-a75653edc055",
     "title": "2 Beaten-Down ETFs That Could Make a Comeback in 2027",
     "publisher": "MarketBeat",
     "link": "https://finance.yahoo.com/markets/stocks/articles/2-beaten-down-etfs-could-130000909.html",
     "publishedAt": "2026-12-20T13:00:00.000Z",
-    "timeAgo": "16h ago",
+    "timeAgo": "41h ago",
     "category": "General AI",
     "impact": "High Impact",
     "summary": "Live market intelligence reported by MarketBeat."
@@ -16,7 +27,7 @@
     "publisher": "Zacks",
     "link": "https://finance.yahoo.com/technology/ai/articles/wary-anthropic-stock-invest-4-120100914.html",
     "publishedAt": "2026-12-18T12:01:00.000Z",
-    "timeAgo": "65h ago",
+    "timeAgo": "90h ago",
     "category": "Frontier Labs",
     "impact": "High Impact",
     "summary": "Live market intelligence reported by Zacks."
@@ -27,9 +38,9 @@
     "publisher": "Zacks",
     "link": "https://finance.yahoo.com/technology/ai/articles/2027-robotics-etfs-focus-120000154.html",
     "publishedAt": "2026-12-18T12:00:00.000Z",
-    "timeAgo": "65h ago",
+    "timeAgo": "90h ago",
     "category": "General AI",
-    "impact": "High Impact",
+    "impact": "Market Sentiment",
     "summary": "Live market intelligence reported by Zacks."
   },
   {
@@ -38,7 +49,7 @@
     "publisher": "Simply Wall St.",
     "link": "https://finance.yahoo.com/markets/stocks/articles/etfs-abb-without-industrial-risk-131110655.html",
     "publishedAt": "2026-12-16T13:11:10.000Z",
-    "timeAgo": "112h ago",
+    "timeAgo": "137h ago",
     "category": "General AI",
     "impact": "Market Sentiment",
     "summary": "Live market intelligence reported by Simply Wall St.."
@@ -49,7 +60,7 @@
     "publisher": "Zacks",
     "link": "https://finance.yahoo.com/technology/ai/articles/still-hold-high-conviction-ai-145200475.html",
     "publishedAt": "2026-12-14T14:52:00.000Z",
-    "timeAgo": "158h ago",
+    "timeAgo": "183h ago",
     "category": "General AI",
     "impact": "Market Sentiment",
     "summary": "Live market intelligence reported by Zacks."
@@ -60,7 +71,7 @@
     "publisher": "Moby",
     "link": "https://finance.yahoo.com/technology/ai/articles/nscale-45-billion-ai-bet-170013684.html",
     "publishedAt": "2026-12-11T17:00:13.000Z",
-    "timeAgo": "228h ago",
+    "timeAgo": "253h ago",
     "category": "General AI",
     "impact": "Market Sentiment",
     "summary": "Live market intelligence reported by Moby."
@@ -71,7 +82,7 @@
     "publisher": "CNW Group",
     "link": "https://finance.yahoo.com/markets/options/articles/global-x-completes-changes-five-130000706.html",
     "publishedAt": "2026-12-01T13:00:00.000Z",
-    "timeAgo": "472h ago",
+    "timeAgo": "497h ago",
     "category": "General AI",
     "impact": "Market Sentiment",
     "summary": "Live market intelligence reported by CNW Group."
@@ -82,7 +93,7 @@
     "publisher": "MarketBeat",
     "link": "https://finance.yahoo.com/markets/stocks/articles/5-ai-stocks-turning-growth-123500833.html",
     "publishedAt": "2026-12-01T12:35:00.000Z",
-    "timeAgo": "472h ago",
+    "timeAgo": "497h ago",
     "category": "General AI",
     "impact": "Market Sentiment",
     "summary": "Live market intelligence reported by MarketBeat."
@@ -93,19 +104,8 @@
     "publisher": "Zacks",
     "link": "https://finance.yahoo.com/technology/ai/articles/zacks-analyst-blog-highlights-themes-075000158.html",
     "publishedAt": "2026-12-01T07:50:00.000Z",
-    "timeAgo": "477h ago",
+    "timeAgo": "502h ago",
     "category": "Silicon & Power",
-    "impact": "Market Sentiment",
-    "summary": "Live market intelligence reported by Zacks."
-  },
-  {
-    "id": "dfc0b8df-8414-349a-a77e-e07711138e1a",
-    "title": "Should You Stay Out of AI Trade on Signs of Weakness or Buy the Dip?",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/stay-ai-trade-signs-weakness-133800970.html",
-    "publishedAt": "2026-11-30T13:38:00.000Z",
-    "timeAgo": "495h ago",
-    "category": "General AI",
     "impact": "Market Sentiment",
     "summary": "Live market intelligence reported by Zacks."
   }
