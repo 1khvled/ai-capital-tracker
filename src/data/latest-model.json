@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-22T05:57:48.318Z",
+  "timestamp": "2026-12-23T05:18:46.976Z",
   "model_version": "2.7.0",
-  "burstProbability": 58.3,
-  "compositeScore": 58,
+  "burstProbability": 57.9,
+  "compositeScore": 57.9,
   "band": "elevated",
   "coverage": 1,
   "fragilityIndex": 53,
-  "systemicContagionPoints": 2.8,
+  "systemicContagionPoints": 2.7,
   "topDriverIds": [
     "crowd_signal",
     "macro_rates",
@@ -55,10 +55,10 @@
       "label": "Macro interest rates & inflation (US10Y)",
       "kind": "risk",
       "weightPct": 12,
-      "earnedPoints": 8.6,
+      "earnedPoints": 8.5,
       "reading": {
-        "score": 0.716,
-        "reading": "US10Y 5.01% (neutral 3.75%); CPI 3.7% YoY; HY-OAS 365bp; Fed Funds 3.75%",
+        "score": 0.7096,
+        "reading": "US10Y 5.01% (neutral 3.75%); CPI 3.7% YoY; HY-OAS 357bp; Fed Funds 3.75%",
         "coverage": 1
       }
     },
@@ -81,8 +81,8 @@
       "weightPct": 10,
       "earnedPoints": 5.1,
       "reading": {
-        "score": 0.50880166875,
-        "reading": "Annualized pace: $813B/yr; 10.1% backlog; 85d since last mega deal",
+        "score": 0.51130166875,
+        "reading": "Annualized pace: $813B/yr; 10.1% backlog; 86d since last mega deal",
         "coverage": 1
       }
     },
@@ -94,7 +94,7 @@
       "earnedPoints": 9,
       "reading": {
         "score": 1,
-        "reading": "Polymarket crowd: 100.0% YES ($12.99M volume)",
+        "reading": "Polymarket crowd: 100.0% YES ($13.02M volume)",
         "coverage": 1
       }
     },
@@ -175,11 +175,11 @@
     "iterationsCount": 25000,
     "meanProbabilityPct": 54.9,
     "medianProbabilityPct": 51.1,
-    "stdDevPct": 19.3,
-    "variance": 370.6,
+    "stdDevPct": 19.2,
+    "variance": 370.3,
     "ci90Pct": [
-      32.5,
-      83.1
+      32.4,
+      83
     ],
     "ci95Pct": [
       27.5,
@@ -196,7 +196,7 @@
     "conditionalValueAtRisk95Pct": 94.5,
     "valueAtRisk99Pct": 97.4,
     "conditionalValueAtRisk99Pct": 98.2,
-    "skewness": 0.36,
+    "skewness": 0.37,
     "kurtosis": 2.29,
     "histogram": [
       {
@@ -211,46 +211,46 @@
       },
       {
         "range": "20%–30%",
-        "count": 1472,
+        "count": 1469,
         "percentage": 5.9
       },
       {
         "range": "30%–40%",
-        "count": 4326,
-        "percentage": 17.3
+        "count": 4344,
+        "percentage": 17.4
       },
       {
         "range": "40%–50%",
-        "count": 5848,
-        "percentage": 23.4
+        "count": 5867,
+        "percentage": 23.5
       },
       {
         "range": "50%–60%",
-        "count": 3727,
+        "count": 3716,
         "percentage": 14.9
       },
       {
         "range": "60%–70%",
-        "count": 3143,
+        "count": 3148,
         "percentage": 12.6
       },
       {
         "range": "70%–80%",
-        "count": 2907,
-        "percentage": 11.6
+        "count": 2885,
+        "percentage": 11.5
       },
       {
         "range": "80%–90%",
-        "count": 2025,
+        "count": 2018,
         "percentage": 8.1
       },
       {
         "range": "90%–100%",
-        "count": 1237,
-        "percentage": 4.9
+        "count": 1238,
+        "percentage": 5
       }
     ],
-    "executionTimeMs": 250
+    "executionTimeMs": 234
   },
   "_corrections": [
     "2026-10-19 (fix lane A, pass 11): re-evaluated against the corrected src/data/live-inputs.json — macro.highYieldSpreadBps 329 → 323bp (FRED BAMLH0A0HYM2, Oct 15 2026; the published level was the HYG-inverse proxy) and adoption.apiPriceDeclineMultiple 798 → 670× (input basis: GPT-4 $30/1M Mar 2023 → DeepSeek V4.1 Flash $0.0448/1M, OpenRouter Oct 19 2026). The HY-OAS correction moves the macro_rates factor 0.7202 → 0.7154, the composite 63.4 → 63.3 and the burst probability 71.7% → 71.6% (band unchanged: HIGH).",
