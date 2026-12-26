@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-25T05:07:41.971Z",
+  "timestamp": "2026-12-26T05:05:54.947Z",
   "stocks": [
     {
       "ticker": "NVDA",
@@ -266,7 +266,7 @@
       "priceUsd": 234.54,
       "change24hPct": 1.2,
       "category": "Power & Infrastructure",
-      "athUsd": 236.19,
+      "athUsd": 236.23,
       "drawdownFromAthPct": -0.7,
       "role": "AI Cluster 800G/1.6T Ethernet Switching",
       "marketCapDisplay": "$55.6B"
