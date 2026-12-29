@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-28T05:21:41.351Z",
+  "timestamp": "2026-12-29T06:26:13.419Z",
   "model_version": "2.7.0",
   "burstProbability": 55.9,
   "compositeScore": 57.1,
@@ -57,8 +57,8 @@
       "weightPct": 12,
       "earnedPoints": 8.6,
       "reading": {
-        "score": 0.7153333333333334,
-        "reading": "US10Y 5.03% (neutral 3.75%); CPI 3.7% YoY; HY-OAS 355bp; Fed Funds 3.75%",
+        "score": 0.7174,
+        "reading": "US10Y 5.04% (neutral 3.75%); CPI 3.7% YoY; HY-OAS 353bp; Fed Funds 3.75%",
         "coverage": 1
       }
     },
@@ -82,7 +82,7 @@
       "earnedPoints": 5.2,
       "reading": {
         "score": 0.5213016687500001,
-        "reading": "Annualized pace: $813B/yr; 10.1% backlog; 91d since last mega deal",
+        "reading": "Annualized pace: $813B/yr; 10.1% backlog; 92d since last mega deal",
         "coverage": 1
       }
     },
@@ -94,7 +94,7 @@
       "earnedPoints": 9,
       "reading": {
         "score": 1,
-        "reading": "Polymarket crowd: 100.0% YES ($13.20M volume)",
+        "reading": "Polymarket crowd: 100.0% YES ($13.21M volume)",
         "coverage": 1
       }
     },
@@ -146,47 +146,47 @@
   },
   "minsky": {
     "hedgeSharePct": 55.3,
-    "speculativeSharePct": 31.7,
-    "ponziSharePct": 13,
-    "minskyFragilityIndex": 65.7,
+    "speculativeSharePct": 31.8,
+    "ponziSharePct": 12.9,
+    "minskyFragilityIndex": 65.5,
     "currentRegime": "Speculative Transition",
-    "refinancingFreezeProbabilityPct": 19.7,
+    "refinancingFreezeProbabilityPct": 19.6,
     "breakdown": {
       "hedgeDebtUsd": 118834391200,
-      "speculativeDebtUsd": 68120256800,
-      "ponziDebtUsd": 27935752000
+      "speculativeDebtUsd": 68335147200,
+      "ponziDebtUsd": 27720861600
     },
-    "interpretation": "Speculative Transition: 31.7% of debt requires continuous market rollover, and 13.0% relies on equity subsidies. While hyperscalers remain Hedge units (55.3%), peripheral cloud providers and foundation labs face a 19.7% probability of refinancing freeze.",
-    "fragilityIndex": 65.7,
+    "interpretation": "Speculative Transition: 31.8% of debt requires continuous market rollover, and 12.9% relies on equity subsidies. While hyperscalers remain Hedge units (55.3%), peripheral cloud providers and foundation labs face a 19.6% probability of refinancing freeze.",
+    "fragilityIndex": 65.5,
     "regime": "Speculative Transition",
-    "ponziDebtSharePct": 13
+    "ponziDebtSharePct": 12.9
   },
   "shillerCape": {
     "aiCapeMultiple": 32.4,
     "historicalMedianCape": 17.2,
     "earningsYieldPct": 3.09,
-    "real10yYieldPct": 2.68,
-    "excessCapeYieldPct": 0.41,
+    "real10yYieldPct": 2.69,
+    "excessCapeYieldPct": 0.4,
     "equityRiskPremiumBand": "Compressed (<1.5%)",
     "equityRiskPremiumStatus": "Compressed (<1.5%)",
-    "interpretation": "Excess CAPE Yield of +0.41% is in the Compressed band (<1.5%), indicating that AI and mega-cap tech equities offer a wafer-thin risk premium over real Treasuries (2.68%). Tech valuation multiples (CAPE 32.4x vs historical median 17.2x) leave negligible safety margin against interest rate or earnings growth disappointments."
+    "interpretation": "Excess CAPE Yield of +0.40% is in the Compressed band (<1.5%), indicating that AI and mega-cap tech equities offer a wafer-thin risk premium over real Treasuries (2.69%). Tech valuation multiples (CAPE 32.4x vs historical median 17.2x) leave negligible safety margin against interest rate or earnings growth disappointments."
   },
   "monteCarlo": {
     "iterationsCount": 25000,
     "meanProbabilityPct": 52.9,
-    "medianProbabilityPct": 48.7,
+    "medianProbabilityPct": 48.8,
     "stdDevPct": 19.5,
-    "variance": 380.8,
+    "variance": 380.2,
     "ci90Pct": [
-      30.4,
+      30.5,
       81.7
     ],
     "ci95Pct": [
-      25.7,
+      25.8,
       89
     ],
     "ciType": "input-sensitivity range (not a probability interval)",
-    "bandLowPct": 25.7,
+    "bandLowPct": 25.8,
     "simulatedShockCorrelations": {
       "cdsHy": 0.802
     },
@@ -201,56 +201,56 @@
     "histogram": [
       {
         "range": "0%–10%",
-        "count": 13,
-        "percentage": 0.1
+        "count": 12,
+        "percentage": 0
       },
       {
         "range": "10%–20%",
-        "count": 433,
+        "count": 428,
         "percentage": 1.7
       },
       {
         "range": "20%–30%",
-        "count": 1875,
+        "count": 1864,
         "percentage": 7.5
       },
       {
         "range": "30%–40%",
-        "count": 5140,
-        "percentage": 20.6
+        "count": 5111,
+        "percentage": 20.4
       },
       {
         "range": "40%–50%",
-        "count": 5586,
-        "percentage": 22.3
+        "count": 5612,
+        "percentage": 22.4
       },
       {
         "range": "50%–60%",
-        "count": 3323,
+        "count": 3335,
         "percentage": 13.3
       },
       {
         "range": "60%–70%",
-        "count": 3104,
+        "count": 3108,
         "percentage": 12.4
       },
       {
         "range": "70%–80%",
-        "count": 2649,
+        "count": 2647,
         "percentage": 10.6
       },
       {
         "range": "80%–90%",
-        "count": 1746,
+        "count": 1749,
         "percentage": 7
       },
       {
         "range": "90%–100%",
-        "count": 1131,
+        "count": 1134,
         "percentage": 4.5
       }
     ],
-    "executionTimeMs": 254
+    "executionTimeMs": 250
   },
   "_corrections": [
     "2026-10-19 (fix lane A, pass 11): re-evaluated against the corrected src/data/live-inputs.json — macro.highYieldSpreadBps 329 → 323bp (FRED BAMLH0A0HYM2, Oct 15 2026; the published level was the HYG-inverse proxy) and adoption.apiPriceDeclineMultiple 798 → 670× (input basis: GPT-4 $30/1M Mar 2023 → DeepSeek V4.1 Flash $0.0448/1M, OpenRouter Oct 19 2026). The HY-OAS correction moves the macro_rates factor 0.7202 → 0.7154, the composite 63.4 → 63.3 and the burst probability 71.7% → 71.6% (band unchanged: HIGH).",
