@@ -77,12 +77,12 @@
     "circularShare": 0.027,
     "announcedShare": 0.101,
     "megaCountLast12m": 15,
-    "daysSinceLastMega": 93,
+    "daysSinceLastMega": 94,
     "count": 169
   },
   "crowd": {
     "yesProbability": 1,
-    "volumeUsd": 13221781.534099001,
+    "volumeUsd": 13249060.289499002,
     "bubble2026Probability": 1,
     "bubble2027Probability": 1,
     "activeContractsCount": 16,
@@ -242,7 +242,7 @@
         "endDate": "2027-01-01T04:59:00Z",
         "closed": false,
         "active": true,
-        "liquidityUsd": 46797,
+        "liquidityUsd": 38343,
         "spreadPct": 0.2,
         "oneDayPriceChangePct": 0,
         "referralUrl": "https://polymarket.com/event/openai-ipo-by?r=AIbubble"
@@ -252,15 +252,15 @@
         "question": "Will OpenAI IPO by March 31 2027?",
         "slug": "will-openai-ipo-by-march-31-2027",
         "eventSlug": "openai-ipo-by",
-        "yesProbabilityPct": 17,
-        "noProbabilityPct": 83,
-        "volumeUsd": 98361,
+        "yesProbabilityPct": 15,
+        "noProbabilityPct": 85,
+        "volumeUsd": 99113,
         "endDate": "2027-04-01T03:59:00Z",
         "closed": false,
         "active": true,
-        "liquidityUsd": 14209,
+        "liquidityUsd": 15343,
         "spreadPct": 2,
-        "oneDayPriceChangePct": 0.5,
+        "oneDayPriceChangePct": -2,
         "referralUrl": "https://polymarket.com/event/openai-ipo-by?r=AIbubble"
       },
       {
@@ -268,15 +268,15 @@
         "question": "Will OpenAI IPO by June 30, 2027?",
         "slug": "will-openai-ipo-by-june-30-2027",
         "eventSlug": "openai-ipo-by",
-        "yesProbabilityPct": 58.5,
-        "noProbabilityPct": 41.5,
-        "volumeUsd": 108957,
+        "yesProbabilityPct": 56,
+        "noProbabilityPct": 44,
+        "volumeUsd": 115962,
         "endDate": "2027-07-01T03:59:00Z",
         "closed": false,
         "active": true,
-        "liquidityUsd": 18535,
-        "spreadPct": 1,
-        "oneDayPriceChangePct": 4,
+        "liquidityUsd": 17670,
+        "spreadPct": 4,
+        "oneDayPriceChangePct": -2.5,
         "referralUrl": "https://polymarket.com/event/openai-ipo-by?r=AIbubble"
       },
       {
@@ -284,15 +284,15 @@
         "question": "OpenAI announces it has achieved AGI before 2027?",
         "slug": "openai-announces-it-has-achieved-agi-before-2027",
         "eventSlug": "openai-announces-it-has-achieved-agi-before-2027",
-        "yesProbabilityPct": 0.7,
+        "yesProbabilityPct": 0.6,
         "noProbabilityPct": 99.4,
-        "volumeUsd": 468675,
+        "volumeUsd": 473090,
         "endDate": "2027-01-01T04:59:00Z",
         "closed": false,
         "active": true,
-        "liquidityUsd": 18051,
-        "spreadPct": 0.1,
-        "oneDayPriceChangePct": -0.7,
+        "liquidityUsd": 21657,
+        "spreadPct": 0.4,
+        "oneDayPriceChangePct": 0,
         "referralUrl": "https://polymarket.com/event/openai-announces-it-has-achieved-agi-before-2027?r=AIbubble"
       },
       {
@@ -306,7 +306,7 @@
         "endDate": "2027-01-01T04:59:00Z",
         "closed": false,
         "active": true,
-        "liquidityUsd": 7943,
+        "liquidityUsd": 6941,
         "spreadPct": 0.1,
         "oneDayPriceChangePct": 0,
         "referralUrl": "https://polymarket.com/event/openai-1t-ipo-before-2027?r=AIbubble"
@@ -322,7 +322,7 @@
         "endDate": "2027-01-01T04:59:00Z",
         "closed": false,
         "active": true,
-        "liquidityUsd": 7477,
+        "liquidityUsd": 4854,
         "spreadPct": 0.1,
         "oneDayPriceChangePct": 0,
         "referralUrl": "https://polymarket.com/event/anthropic-acquired-before-2027?r=AIbubble"
@@ -332,13 +332,13 @@
         "question": "US recession by end of 2026?",
         "slug": "us-recession-by-end-of-2026",
         "eventSlug": "us-recession-by-end-of-2026",
-        "yesProbabilityPct": 1,
-        "noProbabilityPct": 99.1,
-        "volumeUsd": 2790092,
+        "yesProbabilityPct": 0.9,
+        "noProbabilityPct": 99.2,
+        "volumeUsd": 2805198,
         "endDate": "2027-01-31T00:00:00Z",
         "closed": false,
         "active": true,
-        "liquidityUsd": 100987,
+        "liquidityUsd": 99055,
         "spreadPct": 0.3,
         "oneDayPriceChangePct": -0.1,
         "referralUrl": "https://polymarket.com/event/us-recession-by-end-of-2026?r=AIbubble"
@@ -346,7 +346,7 @@
     ],
     "referralCode": "AIbubble",
     "referralUrl": "https://polymarket.com/?r=AIbubble",
-    "note": "Live Polymarket sync across 6 active AI prediction events (Volume: $13.22M)"
+    "note": "Live Polymarket sync across 6 active AI prediction events (Volume: $13.25M)"
   },
   "adoption": {
     "topProductUsers": 1200000000,
@@ -367,7 +367,7 @@
     "fedFundsRatePct": 3.75,
     "rateHikeRiskBps": 25,
     "realYield10y": 2.71,
-    "highYieldSpreadBps": 352,
+    "highYieldSpreadBps": 351,
     "note": "FRED-verified Oct 19 2026: US10Y 5.10% (DGS10, Oct 15); 10y breakeven 2.35% (T10YIE, Oct 16) → real 10y 2.75%; CPI +3.72% YoY (CPIAUCSL Sep 2026); Fed funds 3.75% (FEDFUNDS Sep 2026 — cut cycle); US HY OAS 323bp (BAMLH0A0HYM2, Oct 15 2026)"
   },
   "aiDebt": {
@@ -450,7 +450,7 @@
     ]
   },
   "meta": {
-    "last_synced_at": "2026-12-30T05:31:51.682Z",
+    "last_synced_at": "2026-12-31T05:34:27.918Z",
     "sync_mode": "autonomous_24h_telemetry",
     "sources": [
       "Federal Reserve Economic Data (FRED) St. Louis API (DGS10, DGS2, BAMLH0A0HYM2, FEDFUNDS)",

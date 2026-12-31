@@ -1,11 +1,22 @@
 [
   {
+    "id": "8a6f8aca-79b4-3f2f-95e9-229d2ffc7f32",
+    "title": "Why Anthropic Risks May Look Smaller Inside 3 ETFs",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/technology/ai/articles/why-anthropic-risks-may-look-160602434.html",
+    "publishedAt": "2026-12-30T16:06:02.000Z",
+    "timeAgo": "13h ago",
+    "category": "Frontier Labs",
+    "impact": "High Impact",
+    "summary": "Live market intelligence reported by Simply Wall St.."
+  },
+  {
     "id": "302cfcbb-2551-3409-9baf-15ca7aa92ecd",
     "title": "5 Artificial Intelligence ETFs that Have Surpassed Nasdaq-100 in 2026",
     "publisher": "Zacks",
     "link": "https://finance.yahoo.com/markets/options/articles/5-artificial-intelligence-etfs-surpassed-120000685.html",
     "publishedAt": "2026-12-23T12:00:00.000Z",
-    "timeAgo": "162h ago",
+    "timeAgo": "186h ago",
     "category": "General AI",
     "impact": "High Impact",
     "summary": "Live market intelligence reported by Zacks."
@@ -16,7 +27,7 @@
     "publisher": "Zacks",
     "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-botz-085600953.html",
     "publishedAt": "2026-12-21T08:56:00.000Z",
-    "timeAgo": "213h ago",
+    "timeAgo": "237h ago",
     "category": "General AI",
     "impact": "High Impact",
     "summary": "Live market intelligence reported by Zacks."
@@ -27,9 +38,9 @@
     "publisher": "MarketBeat",
     "link": "https://finance.yahoo.com/markets/stocks/articles/2-beaten-down-etfs-could-130000909.html",
     "publishedAt": "2026-12-20T13:00:00.000Z",
-    "timeAgo": "233h ago",
+    "timeAgo": "257h ago",
     "category": "General AI",
-    "impact": "High Impact",
+    "impact": "Market Sentiment",
     "summary": "Live market intelligence reported by MarketBeat."
   },
   {
@@ -38,7 +49,7 @@
     "publisher": "Zacks",
     "link": "https://finance.yahoo.com/technology/ai/articles/wary-anthropic-stock-invest-4-120100914.html",
     "publishedAt": "2026-12-18T12:01:00.000Z",
-    "timeAgo": "282h ago",
+    "timeAgo": "306h ago",
     "category": "Frontier Labs",
     "impact": "Market Sentiment",
     "summary": "Live market intelligence reported by Zacks."
@@ -49,7 +60,7 @@
     "publisher": "Zacks",
     "link": "https://finance.yahoo.com/technology/ai/articles/2027-robotics-etfs-focus-120000154.html",
     "publishedAt": "2026-12-18T12:00:00.000Z",
-    "timeAgo": "282h ago",
+    "timeAgo": "306h ago",
     "category": "General AI",
     "impact": "Market Sentiment",
     "summary": "Live market intelligence reported by Zacks."
@@ -60,7 +71,7 @@
     "publisher": "InvestorsHub",
     "link": "https://finance.yahoo.com/technology/ai/articles/aitx-subsidiary-rad-receives-first-154755864.html",
     "publishedAt": "2026-12-17T15:47:55.000Z",
-    "timeAgo": "302h ago",
+    "timeAgo": "326h ago",
     "category": "General AI",
     "impact": "Market Sentiment",
     "summary": "Live market intelligence reported by InvestorsHub."
@@ -71,7 +82,7 @@
     "publisher": "GlobeNewswire",
     "link": "https://finance.yahoo.com/technology/ai/articles/aitx-rad-lands-first-raia-134000260.html",
     "publishedAt": "2026-12-17T13:40:00.000Z",
-    "timeAgo": "304h ago",
+    "timeAgo": "328h ago",
     "category": "General AI",
     "impact": "Market Sentiment",
     "summary": "Live market intelligence reported by GlobeNewswire."
@@ -82,7 +93,7 @@
     "publisher": "Simply Wall St.",
     "link": "https://finance.yahoo.com/markets/stocks/articles/etfs-abb-without-industrial-risk-131110655.html",
     "publishedAt": "2026-12-16T13:11:10.000Z",
-    "timeAgo": "328h ago",
+    "timeAgo": "352h ago",
     "category": "General AI",
     "impact": "Market Sentiment",
     "summary": "Live market intelligence reported by Simply Wall St.."
@@ -93,20 +104,9 @@
     "publisher": "Zacks",
     "link": "https://finance.yahoo.com/technology/ai/articles/still-hold-high-conviction-ai-145200475.html",
     "publishedAt": "2026-12-14T14:52:00.000Z",
-    "timeAgo": "375h ago",
+    "timeAgo": "399h ago",
     "category": "General AI",
     "impact": "Market Sentiment",
     "summary": "Live market intelligence reported by Zacks."
-  },
-  {
-    "id": "c01407bb-a369-34ef-92bb-211af514cadc",
-    "title": "Nscale’s $45 Billion AI Bet Hits a Financing Wall",
-    "publisher": "Moby",
-    "link": "https://finance.yahoo.com/technology/ai/articles/nscale-45-billion-ai-bet-170013684.html",
-    "publishedAt": "2026-12-11T17:00:13.000Z",
-    "timeAgo": "445h ago",
-    "category": "General AI",
-    "impact": "Market Sentiment",
-    "summary": "Live market intelligence reported by Moby."
   }
 ]
